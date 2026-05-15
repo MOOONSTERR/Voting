@@ -1,0 +1,97 @@
+{
+  "images": [
+    {
+      "id": 1778486390653.554,
+      "url": "http://localhost:3001/uploads/1778486390372-DSC08317.jpg",
+      "title": "Work-01",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.5664,
+      "url": "http://localhost:3001/uploads/1778486390466-DSC08353.jpg",
+      "title": "Work-02",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.6091,
+      "url": "http://localhost:3001/uploads/1778486390538-JP NELSON OPENIG-18.jpg",
+      "title": "Work-03",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.2117,
+      "url": "http://localhost:3001/uploads/1778486390549-JP NELSON OPENIG-22.jpg",
+      "title": "Work-04",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.2651,
+      "url": "http://localhost:3001/uploads/1778486390565-JP NELSON OPENIG-109.jpg",
+      "title": "Work-05",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.7896,
+      "url": "http://localhost:3001/uploads/1778486390577-JP NELSON OPENIG-115.jpg",
+      "title": "Work-06",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.1543,
+      "url": "http://localhost:3001/uploads/1778486390585-JP NELSON OPENIG-117.jpg",
+      "title": "Work-07",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.6187,
+      "url": "http://localhost:3001/uploads/1778486390598-JP NELSON OPENIG-120.jpg",
+      "title": "Work-08",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.2776,
+      "url": "http://localhost:3001/uploads/1778486390606-JP NELSON OPENIG-133.jpg",
+      "title": "Work-09",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.975,
+      "url": "http://localhost:3001/uploads/1778486390620-JP NELSON OPENIG-136.jpg",
+      "title": "Work-10",
+      "description": "",
+      "votes": 0
+    },
+    {
+      "id": 1778486390653.649,
+      "url": "http://localhost:3001/uploads/1778486390636-JP NELSON OPENIG-137.jpg",
+      "title": "Work-11",
+      "description": "",
+      "votes": 0
+    }
+  ],
+  "admin": {
+    "username": "admin",
+    "password": "admin"
+  },
+  "settings": {
+    "deadline": "2026-05-17T16:00:00.000Z",
+    "siteTitleZh": "JP Nelson Voting",
+    "siteSubtitleZh": "Vote for your favorite design!",
+    "siteTitleEn": "JP Nelson Voting",
+    "siteSubtitleEn": "Vote for your favorite design!",
+    "primaryColor": "#0071BC",
+    "secondaryColor": "#F58220",
+    "bgColor": "#f0f7ff",
+    "navColor": "#ffffff",
+    "textColor": "#1a1a1a"
+  }
+}
